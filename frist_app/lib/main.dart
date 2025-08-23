@@ -1,4 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:frist_app/procard.dart';
+import 'package:frist_app/profilecard.dart';
+import 'package:frist_app/week3.dart';
 
 void main() {
   runApp(const MyApp());
@@ -28,8 +31,8 @@ class MyWidget extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text('Color Layout', style: TextStyle(color: Colors.white)),
-        backgroundColor: Colors.green,
+        title: Text('', style: TextStyle(color: Colors.white)),
+        //backgroundColor: Colors.green,
       ),
 
       //body: Center(child: Text("HELLO WORLD" ,
@@ -138,11 +141,9 @@ class MyWidget extends StatelessWidget {
           Container( height: 65, width: 65,decoration: BoxDecoration(shape: BoxShape.circle,color: Colors.yellow),),
         ],
       ),*/
-     
-     
-     
-     //body: Center(child: Stack(children: [],),),
-      body: Container(child: Center(child: Stack(alignment: AlignmentDirectional.center,
+
+      //body: Center(child: Stack(children: [],),),
+      /*body: Container(child: Center(child: Stack(alignment: AlignmentDirectional.center,
       children: [
               Container( height: 300, width:120,decoration: BoxDecoration(shape: BoxShape.rectangle,color: Colors.black , borderRadius: BorderRadius.circular(10)),),
                Positioned(top: 10 ,child: Container( height: 80, width: 80,decoration: BoxDecoration(shape: BoxShape.circle,color: Colors.red),),),
@@ -152,10 +153,26 @@ class MyWidget extends StatelessWidget {
       ]
       ,)
       )
-      ),
-      
+      ),*/
+      /* body: Center(
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            ElevatedButton(
+              onPressed: () {
+                print('Clicked');
+              },
+              child: Text('click me'),
+            ),
+            SizedBox(height: 20), // เว้นช่องว่างระหว่างปุ่มกับรูป
+            Image.asset('man.jpg', height: 200, width: 200),
+            Icon(Icon.add)
+          ],
+        ),
+      ),*/
 
-
+      //body: Week(),
+      body: Procardz(),
     );
   }
 }
